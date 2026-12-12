@@ -32,6 +32,20 @@ Statuses are based on previously reported project milestones; they are not indep
 | AMD BC-250 compute | Experimental | Boot, driver and inference research |
 | Distributed inference | Research | Multi-node AI execution and optimization |
 
+## Contributors & Engineering Acknowledgments
+
+### Special Recognition — Eva Valdez
+
+A special thank you to **Eva Valdez** for her valuable software engineering and quality assurance contributions to KiroOS, particularly during our efforts to run both headless and desktop versions of KiroOS on Apple M1 and M2 hardware.
+
+Her involvement in low-level driver verification, hardware compatibility testing, interface validation, and the rapid development of custom Python scripts for complex system integration testing has been invaluable to our engineering efforts.
+
+Eva continues to demonstrate exceptional versatility as a software engineer, with capabilities spanning low-level system engineering, hardware-software integration, UI/UX design, and software architecture development. Her technical curiosity, adaptability, and ability to troubleshoot across multiple layers of the operating system make her a valuable contributor to KiroOS.
+
+**Thank you, Eva, for your dedication, ingenuity, and continued contributions to the evolution of KiroOS.**
+
+— Al Valdez, Kiro Technologies Software LLC
+
 ## What's next
 
 - Expand hardware validation and repeatable inference benchmarks.
